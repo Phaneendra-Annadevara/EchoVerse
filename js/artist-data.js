@@ -385,7 +385,7 @@ const artistDatabase = {
         monthlyListeners: "125.2 Million", //
 
         banner: "assets/justin-banner.jpeg",
-        profile:"assets/Justin-banner.jpeg",
+        profile:"assets/justin-banner.jpeg",
 
         songs: [
 
@@ -1002,7 +1002,7 @@ const artistDatabase = {
         monthlyListeners: "62.5 Million",
 
         banner: "assets/lana-banner.jpeg",
-        profile:"assets/lana-banner.jpeg",
+        profile:"assets/lana.jpeg",
 
         songs: [
 
@@ -1553,32 +1553,32 @@ const artistDatabase = {
        albums: [
     {
         name: "Joytime",
-        image: "ALbumCovers/mello/joytime.jpeg",
+        image: "AlbumCovers/mello/joytime.jpeg",
         link: "https://open.spotify.com/search/joytime%20marshmello"
     },
     {
         name: "Sugar Papi",
-        image: "ALbumCovers/mello/sugar.jpeg",
+        image: "AlbumCovers/mello/sugar.jpeg",
         link: "https://open.spotify.com/search/sugar%20papi%20marshmello"
     },
     {
         name: "Shockwave",
-        image: "ALbumCovers/mello/shock.jpeg",
+        image: "AlbumCovers/mello/shock.jpeg",
         link: "https://open.spotify.com/search/shockwave%20marshmello"
     },
     {
         name: "Joytime III",
-        image: "ALbumCovers/mello/joytime3.jpeg",
+        image: "AlbumCovers/mello/joytime3.jpeg",
         link: "https://open.spotify.com/search/joytime%20iii%20marshmello"
     },
     {
         name: "Joytime II",
-        image: "ALbumCovers/mello/joytime2.jpeg",
+        image: "AlbumCovers/mello/joytime2.jpeg",
         link: "https://open.spotify.com/search/joytime%20ii%20marshmello"
     },
     {
         name: "Fortnite Extended Set",
-        image: "ALbumCovers/mello/fortnite.jpeg",
+        image: "AlbumCovers/mello/fortnite.jpeg",
         link: "https://open.spotify.com/search/fortnite%20extended%20set%20marshmello"
     }
 ],
