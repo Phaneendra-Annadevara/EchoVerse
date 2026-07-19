@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+   <div class="back-link">
+
+    <a href="artists.html">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Back to Artists
+
+    </a>
+
+</div>
+
+<section class="artist-page">
+
+    <div class="artist-banner">
+
+        <img id="artist-banner-img" src="" alt="">
+
+        <div class="artist-overlay">
+
+            <h1 id="artist-name"></h1>
+
+            <p id="artist-genre"></p>
+
+            <div class="artist-stats">
+
+                <span id="artist-listeners"></span>
+
+            </div>
+
+            <button class="follow-btn">Follow</button>
+
+        </div>
+
+    </div>
+
+    <section class="songs-section">
+
+        <h2>Top Songs</h2>
+
+        <div id="songs-container"></div>
+
+    </section>
+
+    <section class="albums-section">
+
+        <h2>More Albums</h2>
+
+        <div id="albums-container"></div>
+
+    </section>
+
+    <section class="similar-section">
+
+        <h2>Similar Artists</h2>
+
+        <div id="similar-container"></div>
+
+    </section>
+
+</section>
+
+<script src="js/artist-data.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

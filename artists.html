@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoVerse | Artists</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="back-link">
+
+    <a href="index.html">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Back to Home
+
+    </a>
+
+</div>
+    <section class="artists-header">
+
+    <h1>Explore Artists</h1>
+
+    <p>Find your favourite artists from around the world.</p>
+
+</section>
+
+<!-- =========================
+    section-2
+========================= -->
+<div class="search-large">
+
+    <i class="fa-solid fa-magnifying-glass"></i>
+
+    <input
+        id="search-input"
+        type="text"
+        placeholder="Search artists...">
+
+    <div id="search-results"></div>
+
+</div>
+
+<!-- ===================================
+      section -3  FEATURED ARTIST - card of them
+=================================== -->
+
+<section class="featured-artist">
+    <div class="featured-overlay">
+        <span class="featured-tag">
+            Featured Artist
+        </span>
+        <h2>The Weeknd</h2>
+        <p>
+            One of the most streamed artists in the world,
+            known for timeless hits and cinematic albums.
+        </p>
+        <a href="artist.html?artist=weeknd">
+            <button class="explore-btn">
+                Explore Artist
+            </button>
+        </a>
+    </div>
+</section>
+
+<!-- ===================================
+        TRENDING ARTISTS
+=================================== -->
+<section class="trending-artists">
+        <div class="artist-title">
+            <h2>Trending Artists</h2>
+            <p>Discover the world's most streamed artists.</p>
+        </div>
+        <div class="artist-slider">
+            <img id="slider-image"
+                src="assets/weeknd-banner.jpeg"
+                alt="Artist Banner">
+            <div class="banner-overlay">
+                <h2 id="slider-name">The Weeknd</h2>
+                <p id="slider-genre">
+                    Pop • R&B
+                </p>
+                <a id="slider-link" href="artist.html">
+                    <button class="banner-btn">
+                        Explore Artist
+                    </button>
+                </a>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+</section>
+
+
+ <!-- section3.  genres.  REUSE -->
+      <section class="genres" id="genres">
+        <div class="genre-title">
+            <h2>Explore Genres</h2>
+            <div class="section-divider"></div>
+            <p>Explore artists across your favorite genres.. </p>
+        </div>
+        <!-- genre button redirect here -->
+            <div class="genre-container" id="genres">
+                <button class="genre-opt active" data-filter="all">All</button>
+                <button class="genre-opt" data-filter="pop">🎤 Pop</button>
+                <button class="genre-opt" data-filter="rock">🎸 Rock</button>
+                <button class="genre-opt" data-filter="hiphop">🎙 Hip-Hop</button>
+                <button class="genre-opt" data-filter="edm">🎧 EDM</button>
+                <button class="genre-opt" data-filter="kpop">🌸 K-Pop</button>
+            </div>
+      </section>
+
+      <!-- section 4 main artists sectionn. 
+        v 1.0 only sleected minimal artists 
+      -->
+<!-- ===================================
+        ALL ARTISTS
+=================================== -->
+
+
+<!-- artists button redirect here -->
+<section class="all-artists" id="artists">
+    <div class="artist-title">
+        <h2>All Artists</h2>
+        <p>Browse our collection of artists from around the world.</p>
+    </div>
+    <div class="artist-grid">
+        <a href="artist.html?artist=taylor" class="artist-card" data-genre="pop">
+            <img src="assets/TaylorSwift.jpeg">
+            <div class="artist-info">
+                <h3>Taylor Swift</h3>
+                <p>Pop -Chameleon</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=weeknd" class="artist-card" data-genre="pop">
+            <img src="AlbumCovers/Theweeknd/afterhours.jpeg">
+            <div class="artist-info">
+                <h3>The Weeknd</h3>
+                <p>Pop . R&B</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=michael" class="artist-card" data-genre="pop">
+            <img src="assets/MJ.jpeg">
+            <div class="artist-info">
+                <h3>Michael Jackson</h3>
+                <p>Classic . Pop</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=justin" class="artist-card" data-genre="pop">
+            <img src="assets/Justin.jpeg">
+            <div class="artist-info">
+                <h3>Justin Bieber</h3>
+                <p>Pop . R&B</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=selena" class="artist-card" data-genre="pop">
+            <img src="AlbumCovers/selena/wtsgd.jpeg">
+            <div class="artist-info">
+                <h3>Selena Gomez</h3>
+                <p>Electro . Pop</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=sabrina" class="artist-card" data-genre="pop">
+            <img src="assets/sabrina.jpeg">
+            <div class="artist-info">
+                <h3>Sabrina Carpenter</h3>
+                <p>Retro Dance - Pop</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=sia" class="artist-card" data-genre="pop">
+            <img src="assets/sia.jpeg">
+            <div class="artist-info">
+                <h3>Sia</h3>
+                <p>Electro - Pop</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=billie" class="artist-card" data-genre="pop">
+            <img src="assets/Billie.jpeg">
+            <div class="artist-info">
+                <h3>Billie Eilish</h3>
+                <p>Dark Pop</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=lana" class="artist-card" data-genre="pop">
+            <img src="assets/lana.jpeg">
+            <div class="artist-info">
+                <h3>Lana Del Rey</h3>
+                <p>Baroque Pop</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=coldplay" class="artist-card" data-genre="rock">
+            <img src="AlbumCovers/coldplay/vivala.jpeg">
+            <div class="artist-info">
+                <h3>Coldplay</h3>
+                <p>Pop - Rock</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=arctic_monkeys" class="artist-card" data-genre="rock">
+            <img src="AlbumCovers/AM/favourite.jpeg">
+            <div class="artist-info">
+                <h3>Arctic Monkeys</h3>
+                <p>Indie - Rock</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=eminem" class="artist-card" data-genre="hiphop">
+            <img src="AlbumCovers/eminem/show.jpeg">
+            <div class="artist-info">
+                <h3>Eminem</h3>
+                <p>Hardcore Rap</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=marshmello" class="artist-card" data-genre="edm">
+            <img src="assets/mello.jpeg">
+            <div class="artist-info">
+                <h3>Marshmello</h3>
+                <p>EDM</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=alan_walker" class="artist-card" data-genre="edm">
+            <img src="assets/AlanWalker.jpeg">
+            <div class="artist-info">
+                <h3>Alan Walker</h3>
+                <p>Electropop DJ</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=jennie" class="artist-card" data-genre="kpop">
+            <img src="assets/Jenny.jpeg">
+            <div class="artist-info">
+                <h3>Jennie</h3>
+                <p>K-Pop</p>
+            </div>
+        </a>
+        <a href="artist.html?artist=travis_scott" class="artist-card" data-genre="hiphop">
+            <img src="assets/travis.jpeg">
+            <div class="artist-info">
+                <h3>Travis Scott</h3>
+                <p>Hip-Hop</p>
+            </div>
+        </a>
+    </div>
+
+</section>
+
+<!-- footer reuse  -->
+             <footer class="footer">
+            <div class="footer-logo">
+                <h2>Echoverse</h2>
+                <p>your gateway to discovering artists albums and timeless music</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Home</a>
+                <a href="#">Artists</a>
+                <a href="#">Genres</a>
+                <a href="#">Albums</a>
+                <a href="#">About</a>
+            </div>
+            <div class="footer-social">
+                <a href="#">Github</a>
+                <a href="#">Linkedin</a>
+                <a href="#">Portfolio</a>
+            </div>
+            <div class="footer-bottom">
+                <p> © 2026 EchoVerse</p>
+            </div>
+        </footer>
+
+
+
+<script src="js/artist-data.js"></script>
+<script src="js/script.js"></script>
+</body>
+
+</html>
